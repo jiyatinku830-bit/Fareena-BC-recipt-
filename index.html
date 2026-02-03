@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fareena BC Group Ledger</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #f0f2f5; padding: 20px; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .header { text-align: center; border-bottom: 5px solid #000; padding-bottom: 15px; margin-bottom: 25px; }
+        #memberSearch { width: 100%; padding: 12px; border: 2px solid #ddd; border-radius: 8px; margin-bottom: 20px; box-sizing: border-box; }
+        table { width: 100%; border-collapse: collapse; }
+        th { background: #1a4a7a; color: white; padding: 12px; text-align: left; }
+        td { padding: 12px; border-bottom: 1px solid #eee; font-size: 14px; }
+        .btn-dl { background: #E67E22; color: white; border: none; padding: 6px 12px; border-radius: 4px; cursor: pointer; font-size: 12px; }
+
+        /* Receipt Template - Hidden */
+        #receipt-area { 
+            position: absolute; left: -9999px; width: 600px; background: white; padding: 40px; border: 1px solid #eee; 
+        }
+        .r-header { display: flex; justify-content: space-between; align-items: center; }
+        .r-logo { background: #1a1a1a; color: #f39c12; padding: 10px; font-weight: bold; border-radius: 4px; font-size: 20px; border: 1.5px solid #f39c12; }
+        .r-black-bar { height: 10px; background: black; margin: 15px 0; }
+        .r-footer { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 30px; }
+        .r-seal { border: 2.5px solid #1e3a5f; padding: 8px 15px; color: #1e3a5f; font-weight: bold; text-align: center; font-size: 13px; border-radius: 4px; }
+        .r-sig { font-family: cursive; font-size: 26px; color: #1e3a5f; border-bottom: 1px solid #000; display: inline-block; width: 220px; margin-bottom: 5px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header">
+        <h1>Fareena BC Group</h1>
+        <p>Director: Farena Khatoon</p>
+    </div>
+
+    <input type="text" id="memberSearch" placeholder="Search member name..." onkeyup="filter()">
